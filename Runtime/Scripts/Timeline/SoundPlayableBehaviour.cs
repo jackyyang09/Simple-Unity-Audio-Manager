@@ -100,7 +100,7 @@ namespace JSAM
                 case PlayState.Playing: // Just paused in-editor
                     Helper.AudioSource.Pause();
                     break;
-                case PlayState.Delayed:
+                default:
                     break;
             }
 #if PrintStuff
